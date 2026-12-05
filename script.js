@@ -1,6 +1,6 @@
 /* ==========================================================================
    FR7 ENTERPRISE LLC | JavaScript
-   Smooth scroll, header effects, intersection observer, form handling
+   Smooth scroll, header effects, and intersection observer
    ========================================================================== */
 
 (function () {
@@ -8,17 +8,20 @@
 
     // ---- Header scroll effect ----
     const header = document.getElementById('site-header');
-    
+
     function handleScroll() {
+        if (!header) return;
         if (window.scrollY > 40) {
             header.classList.add('scrolled');
         } else {
             header.classList.remove('scrolled');
         }
     }
-    
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
+
+    if (header) {
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll();
+    }
 
     // ---- Mobile navigation toggle ----
     const navToggle = document.getElementById('nav-toggle');
@@ -26,8 +29,9 @@
 
     if (navToggle && navLinks) {
         navToggle.addEventListener('click', function () {
-            navLinks.classList.toggle('open');
+            var open = navLinks.classList.toggle('open');
             navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
 
         // Close nav when link is clicked
@@ -35,6 +39,7 @@
             link.addEventListener('click', function () {
                 navLinks.classList.remove('open');
                 navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
     }
@@ -62,7 +67,7 @@
 
     // ---- Fade-in animations on scroll ----
     var fadeElements = document.querySelectorAll(
-        '.section-header, .about-text, .about-visual, .service-card, .contact-card, .contact-form-wrapper'
+        '.section-header, .about-text, .about-visual, .service-card, .contact-card'
     );
 
     fadeElements.forEach(function (el) {
@@ -87,50 +92,6 @@
     fadeElements.forEach(function (el) {
         observer.observe(el);
     });
-
-    // ---- Contact form handling ----
-    var contactForm = document.getElementById('contact-form');
-    
-    if (contactForm) {
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            var submitBtn = document.getElementById('contact-submit');
-            var originalText = submitBtn.textContent;
-            
-            // Simple validation
-            var name = document.getElementById('contact-name').value.trim();
-            var email = document.getElementById('contact-email').value.trim();
-            var message = document.getElementById('contact-message').value.trim();
-
-            if (!name || !email || !message) {
-                return;
-            }
-
-            // Simulate sending
-            submitBtn.textContent = 'Sending...';
-            submitBtn.disabled = true;
-            submitBtn.style.opacity = '0.7';
-
-            setTimeout(function () {
-                submitBtn.textContent = 'Message Sent ✓';
-                submitBtn.style.background = '#2d6a4f';
-                submitBtn.style.borderColor = '#2d6a4f';
-                submitBtn.style.color = '#fff';
-                submitBtn.style.opacity = '1';
-
-                contactForm.reset();
-
-                setTimeout(function () {
-                    submitBtn.textContent = originalText;
-                    submitBtn.disabled = false;
-                    submitBtn.style.background = '';
-                    submitBtn.style.borderColor = '';
-                    submitBtn.style.color = '';
-                }, 3000);
-            }, 1200);
-        });
-    }
 
     // ---- Active nav link highlighting ----
     var sections = document.querySelectorAll('section[id]');
