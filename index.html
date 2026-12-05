@@ -25,6 +25,7 @@
             </a>
             <nav class="nav-links" id="nav-links" aria-label="Primary">
                 <a href="#products" class="nav-link">Products</a>
+                <a href="#platform" class="nav-link">Platform</a>
                 <a href="#how-it-works" class="nav-link">How it works</a>
                 <a href="#about" class="nav-link">About</a>
                 <a href="#contact" class="nav-link">Contact</a>
@@ -48,7 +49,7 @@
             <div class="wrap hero-grid">
                 <div>
                     <p class="kicker"><i></i> FR7 ENTERPRISE LLC</p>
-                    <h1>Digital products, info-apps, and SaaS.</h1>
+                    <h1 class="grad-text">Digital products, info-apps, and SaaS.</h1>
                     <p class="lede">
                         FR7 ENTERPRISE LLC builds and sells digital products online: information
                         products such as courses and digital guides, information apps, and
@@ -59,27 +60,37 @@
                         <a href="#contact" class="btn btn-secondary" id="hero-contact">Contact us</a>
                     </div>
                 </div>
-                <div class="hero-panel" aria-hidden="true">
-                    <div class="panel-top">
+                <div class="dash" aria-hidden="true">
+                    <div class="dash-bar">
                         <span class="dot"></span>
                         <span class="dot"></span>
                         <span class="dot"></span>
-                        <span>Member area</span>
+                        <span class="dash-path">member-area / access</span>
+                        <span class="dash-live"><i class="pulse"></i> digital</span>
                     </div>
-                    <div class="row">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M15 4v3h3"/><path d="M8 12h8M8 16h5"/></svg>
-                        <div><strong>Information product</strong><span>Course or digital guide</span></div>
-                        <span class="pill">Access</span>
-                    </div>
-                    <div class="row">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 8h16"/><path d="M8 13h8M8 16h5"/></svg>
-                        <div><strong>Info-app</strong><span>Content and tools online</span></div>
-                        <span class="pill">Access</span>
-                    </div>
-                    <div class="row">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>
-                        <div><strong>SaaS subscription</strong><span>Renews until cancelled</span></div>
-                        <span class="pill">Active</span>
+                    <div class="dash-body">
+                        <aside class="dash-side">
+                            <span>modules</span>
+                            <b class="on">Guides</b>
+                            <b>Info-apps</b>
+                            <b>SaaS</b>
+                            <span>channel</span>
+                            <b>Email</b>
+                            <b>Member area</b>
+                        </aside>
+                        <div class="dash-main">
+                            <pre class="code"><span class="c-k">grant</span> <span class="c-f">access</span> <span class="c-p">{</span>
+  <span class="c-p">product</span>: <span class="c-s">"digital"</span>
+  <span class="c-p">deliver</span>: <span class="c-s">"email"</span>
+  <span class="c-p">account</span>: <span class="c-s">"member area"</span>
+  <span class="c-p">billing</span>: <span class="c-s">"shown before pay"</span>
+<span class="c-p">}</span></pre>
+                            <div class="dash-rows">
+                                <div><i class="pulse"></i><em>checkout</em> price and terms first</div>
+                                <div><i class="pulse"></i><em>cards</em> not stored by FR7</div>
+                                <div><i class="pulse"></i><em>renewal</em> cancel before the next charge</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -111,6 +122,42 @@
                         </div>
                         <h3>SaaS subscriptions</h3>
                         <p>Software used online for a recurring fee. Access lasts for the billing period shown at checkout and renews until the subscription is cancelled.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="platform">
+            <div class="wrap">
+                <p class="sec-k">Platform</p>
+                <h2 data-reveal>Built for digital delivery.</h2>
+                <p class="sec-intro" data-reveal>Access, checkout, and payment handling for every product. No shipment.</p>
+                <div class="status-rail" aria-hidden="true">
+                    <span><i class="pulse"></i><em>delivery</em> online</span>
+                    <span><i class="pulse"></i><em>access</em> email and member area</span>
+                    <span><i class="pulse"></i><em>checkout</em> price shown first</span>
+                    <span><i class="pulse"></i><em>cards</em> not stored by FR7</span>
+                </div>
+                <div class="cards cards-4">
+                    <article class="card" data-reveal>
+                        <p class="mono-label">01 · access</p>
+                        <h3>Instant access</h3>
+                        <p>As soon as payment is completed, access instructions are emailed. Account products open in a member area.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <p class="mono-label">02 · cloud</p>
+                        <h3>Cloud delivery</h3>
+                        <p>Courses, digital guides, info-apps, and SaaS are delivered on the internet. There is no physical shipment.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <p class="mono-label">03 · checkout</p>
+                        <h3>Encrypted payments</h3>
+                        <p>Card details are submitted to a third-party payment processor. FR7 does not store full card numbers. The price and terms are shown before you pay.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <p class="mono-label">04 · account</p>
+                        <h3>Account security</h3>
+                        <p>Member-area access stays with the account from checkout. Keep the login details for that account confidential.</p>
                     </article>
                 </div>
             </div>
@@ -214,6 +261,7 @@
                     <h2>Company</h2>
                     <ul>
                         <li><a href="/#products" id="footer-products-link">Products</a></li>
+                        <li><a href="/#platform" id="footer-platform-link">Platform</a></li>
                         <li><a href="/#how-it-works" id="footer-how-link">How it works</a></li>
                         <li><a href="/#about" id="footer-about-link">About</a></li>
                         <li><a href="/contact" id="footer-contact-link">Contact</a></li>
