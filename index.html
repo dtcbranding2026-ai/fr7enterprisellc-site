@@ -3,438 +3,304 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="FR7 ENTERPRISE LLC builds and sells digital products online: courses, digital guides, info-apps, and SaaS subscriptions, with electronic delivery and clear billing terms.">
+    <meta name="description" content="FR7 ENTERPRISE LLC sells digital products and subscriptions through web checkout. Access opens in the web app or member area. Sign in with the purchase email.">
     <meta name="author" content="FR7 ENTERPRISE LLC">
     <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#071018">
     <link rel="canonical" href="https://fr7enterprisellc.org/">
-
     <meta property="og:title" content="FR7 ENTERPRISE LLC | Digital Products, Info-Apps, and SaaS">
-    <meta property="og:description" content="FR7 ENTERPRISE LLC builds and sells information products, info-apps, and SaaS subscriptions. Access is delivered online. One-time purchases and recurring subscriptions.">
+    <meta property="og:description" content="Buy on the web. FR7 ENTERPRISE LLC creates an account and delivers access in the web app or member area. Sign in with the purchase email.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fr7enterprisellc.org/">
-
     <title>FR7 ENTERPRISE LLC | Digital Products, Info-Apps, and SaaS</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-
+    <a class="skip" href="#content">Skip to content</a>
     <header class="site-header" id="site-header">
-        <nav class="nav-container">
-            <a href="#hero" class="nav-logo" id="nav-logo">
-                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <rect x="4" y="4" width="32" height="32" rx="8" stroke="currentColor" stroke-width="1.5"/>
-                    <text x="20" y="25.5" text-anchor="middle" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="currentColor">F7</text>
-                </svg>
+        <div class="nav">
+            <a href="#hero" class="brand" id="nav-logo">
+                <span class="mark" aria-hidden="true">F7</span>
                 <span>FR7 ENTERPRISE LLC</span>
             </a>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#products" class="nav-link">Products</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
-                <span></span>
-                <span></span>
-                <span></span>
+            <nav class="nav-links" id="nav-links" aria-label="Primary">
+                <a href="#products">Products</a>
+                <a href="#web2app">Web2App</a>
+                <a href="/help">Help</a>
+                <a href="/subscription-terms">Subscriptions</a>
+            </nav>
+            <a class="btn btn-primary nav-cta" href="#contact">Contact</a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
             </button>
-        </nav>
+        </div>
     </header>
 
-    <section class="hero" id="hero">
-        <div class="hero-bg">
-            <div class="hero-grid"></div>
-        </div>
-        <div class="hero-content">
-            <h1 class="hero-title">FR7 ENTERPRISE <span class="llc">LLC</span></h1>
-            <p class="hero-tagline">Digital products, info-apps, and SaaS</p>
-            <p class="hero-description">
-                FR7 ENTERPRISE LLC builds and sells digital products online: information
-                products such as courses and digital guides, information apps, and
-                software subscriptions. Access is delivered electronically after purchase.
-            </p>
-            <div class="hero-actions">
-                <a href="#products" class="btn btn-primary" id="hero-products">See products</a>
-                <a href="#contact" class="btn btn-secondary" id="hero-contact">Contact us</a>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <svg class="hero-illustration" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a digital guide, an information app, and a subscription, with access sent by email">
-                <defs>
-                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#c2703d;stop-opacity:0.15"/>
-                        <stop offset="100%" style="stop-color:#12232b;stop-opacity:0.05"/>
-                    </linearGradient>
-                    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#c2703d;stop-opacity:0.6"/>
-                        <stop offset="100%" style="stop-color:#9d5527;stop-opacity:0.4"/>
-                    </linearGradient>
-                </defs>
-
-                <rect x="36" y="72" width="124" height="164" rx="12" fill="url(#grad1)" stroke="#c2703d" stroke-width="1.2"/>
-                <line x1="54" y1="104" x2="142" y2="104" stroke="#c2703d" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
-                <line x1="54" y1="124" x2="130" y2="124" stroke="#c2703d" stroke-width="2" opacity="0.32" stroke-linecap="round"/>
-                <line x1="54" y1="144" x2="138" y2="144" stroke="#c2703d" stroke-width="2" opacity="0.26" stroke-linecap="round"/>
-                <line x1="54" y1="164" x2="112" y2="164" stroke="#c2703d" stroke-width="2" opacity="0.2" stroke-linecap="round"/>
-                <rect x="54" y="188" width="36" height="24" rx="4" stroke="#c2703d" stroke-width="1.1" opacity="0.55"/>
-                <path d="M60 200 L66 206 L80 192" stroke="#c2703d" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
-
-                <rect x="178" y="40" width="176" height="210" rx="14" fill="url(#grad1)" stroke="#c2703d" stroke-width="1.2"/>
-                <line x1="178" y1="76" x2="354" y2="76" stroke="#c2703d" stroke-width="0.8" opacity="0.4"/>
-                <circle cx="200" cy="58" r="4" fill="#c2703d" opacity="0.5"/>
-                <circle cx="214" cy="58" r="4" fill="#c2703d" opacity="0.35"/>
-                <circle cx="228" cy="58" r="4" fill="#c2703d" opacity="0.25"/>
-                <rect x="198" y="96" width="136" height="52" rx="8" stroke="#c2703d" stroke-width="1" opacity="0.5"/>
-                <line x1="198" y1="168" x2="300" y2="168" stroke="#c2703d" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
-                <line x1="198" y1="186" x2="264" y2="186" stroke="#c2703d" stroke-width="2" opacity="0.25" stroke-linecap="round"/>
-                <circle cx="318" cy="214" r="16" fill="url(#grad2)" stroke="#c2703d" stroke-width="1"/>
-                <path d="M311 214 L316 219 L326 208" stroke="#12232b" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
-
-                <rect x="372" y="86" width="96" height="140" rx="12" fill="url(#grad1)" stroke="#c2703d" stroke-width="1.2"/>
-                <circle cx="420" cy="136" r="22" stroke="#c2703d" stroke-width="1.4" opacity="0.65"/>
-                <path d="M420 122 a14 14 0 1 1 -9 23" stroke="#c2703d" stroke-width="1.7" fill="none" stroke-linecap="round" opacity="0.8"/>
-                <path d="M408 142 l4 4 2-6" stroke="#c2703d" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
-                <line x1="392" y1="176" x2="448" y2="176" stroke="#c2703d" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
-                <line x1="392" y1="192" x2="432" y2="192" stroke="#c2703d" stroke-width="2" opacity="0.22" stroke-linecap="round"/>
-
-                <rect x="96" y="292" width="308" height="62" rx="12" fill="url(#grad1)" stroke="#c2703d" stroke-width="1"/>
-                <rect x="116" y="308" width="42" height="30" rx="3" stroke="#c2703d" stroke-width="1.2"/>
-                <path d="M116 308 L137 324 L158 308" stroke="#c2703d" stroke-width="1.2" fill="none"/>
-                <line x1="176" y1="316" x2="292" y2="316" stroke="#c2703d" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
-                <line x1="176" y1="332" x2="248" y2="332" stroke="#c2703d" stroke-width="2" opacity="0.25" stroke-linecap="round"/>
-                <circle cx="360" cy="323" r="14" fill="url(#grad2)" stroke="#c2703d" stroke-width="1" opacity="0.85"/>
-                <path d="M353 323 L358 328 L368 317" stroke="#12232b" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
-            </svg>
-        </div>
-    </section>
-
-    <section class="services" id="products">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-label">What we sell</span>
-                <h2 class="section-title">Digital products</h2>
-                <div class="section-divider"></div>
-                <p class="section-subtitle">
-                    Information products, info-apps, and SaaS subscriptions, sold and delivered online.
-                </p>
-            </div>
-            <div class="services-grid products-grid">
-                <article class="service-card" id="product-info">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M10 8 h20 a6 6 0 0 1 6 6 v26 H16 a6 6 0 0 0 -6 6 V8z"/>
-                            <path d="M16 8 v26 a6 6 0 0 1 6 6"/>
-                            <line x1="18" y1="18" x2="30" y2="18"/>
-                            <line x1="18" y1="26" x2="28" y2="26"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Information products</h3>
-                    <p class="service-description">
-                        Online courses and digital guides. The material is sold as a digital file or as access inside a member area, and it is delivered electronically.
+    <main id="content">
+        <section class="hero" id="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="kicker"><i></i> FR7 ENTERPRISE LLC · Web2App</p>
+                    <h1>Buy on the web. Sign in and start.</h1>
+                    <p class="lede">
+                        FR7 ENTERPRISE LLC sells subscriptions and digital products through web checkout:
+                        courses, digital guides, info-apps, and SaaS. Web2App delivery creates an account
+                        as soon as payment is completed. Sign in to the web app or member
+                        area with the purchase email.
                     </p>
-                </article>
-
-                <article class="service-card" id="product-apps">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="10" y="8" width="28" height="32" rx="4"/>
-                            <line x1="10" y1="16" x2="38" y2="16"/>
-                            <circle cx="16" cy="12" r="1.2" fill="currentColor" stroke="none"/>
-                            <rect x="16" y="22" width="16" height="10" rx="2"/>
-                        </svg>
+                    <div class="hero-actions">
+                        <a href="#web2app" class="btn btn-primary">See Web2App</a>
+                        <a href="#contact" class="btn btn-secondary">Contact us</a>
                     </div>
-                    <h3 class="service-title">Info-apps</h3>
-                    <p class="service-description">
-                        Information apps that deliver content and tools in a web browser or an app. Access is tied to the purchase or subscription shown at checkout.
-                    </p>
-                </article>
-
-                <article class="service-card" id="product-saas">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="8" y="14" width="32" height="22" rx="4"/>
-                            <path d="M16 14 V12 a8 8 0 0 1 16 0 v2"/>
-                            <path d="M24 22 v6"/>
-                            <path d="M21 25 h6"/>
-                        </svg>
+                </div>
+                <div class="dash" aria-hidden="true">
+                    <div class="dash-bar">
+                        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        <span class="dash-path">web-checkout / app-access</span>
+                        <span class="dash-live"><i class="pulse"></i> web2app</span>
                     </div>
-                    <h3 class="service-title">SaaS subscriptions</h3>
-                    <p class="service-description">
-                        Software used online for a recurring fee. Access lasts for the billing period shown at checkout and renews until the subscription is cancelled.
-                    </p>
-                </article>
+                    <div class="dash-body">
+                        <aside class="dash-side">
+                            <span>modules</span>
+                            <b class="on">Web checkout</b>
+                            <b>Account</b>
+                            <b>App sign-in</b>
+                            <span>channel</span>
+                            <b>Purchase email</b>
+                            <b>Member area</b>
+                        </aside>
+                        <div class="dash-main">
+                            <pre class="code"><span class="c-k">grant</span> <span class="c-f">access</span> <span class="c-p">{</span>
+  <span class="c-p">checkout</span>: <span class="c-s">"web"</span>
+  <span class="c-p">account</span>: <span class="c-s">"created"</span>
+  <span class="c-p">signin</span>: <span class="c-s">"purchase email"</span>
+  <span class="c-p">open</span>: <span class="c-s">"app or member area"</span>
+<span class="c-p">}</span></pre>
+                            <div class="dash-rows">
+                                <div><i class="pulse"></i><em>plan</em> chosen on the web</div>
+                                <div><i class="pulse"></i><em>cards</em> not stored by FR7</div>
+                                <div><i class="pulse"></i><em>renewal</em> cancel before the next charge</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="how" id="how-it-works">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-label">Purchasing</span>
-                <h2 class="section-title">How it works</h2>
-                <div class="section-divider"></div>
-                <p class="section-subtitle">
-                    Checkout shows the price and the terms before any payment is taken. Delivery is digital.
-                </p>
+        <section id="products">
+            <div class="wrap">
+                <p class="sec-k">Products</p>
+                <h2 data-reveal>What you can buy</h2>
+                <p class="sec-intro" data-reveal>Digital products and subscriptions, sold on the web and opened in an app or member area.</p>
+                <div class="cards">
+                    <article class="card" data-reveal>
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h9a3 3 0 0 1 3 3v15H9a3 3 0 0 0-3 3V3z"/><path d="M9 9h6M9 13h4"/></svg></div>
+                        <h3>Information products</h3>
+                        <p>Online courses and digital guides. You buy them on the web and open them in the web app or member area.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M5 7h14"/><rect x="8" y="10" width="8" height="6" rx="1"/></svg></div>
+                        <h3>Info-apps</h3>
+                        <p>Information apps that deliver content and tools. Access follows the purchase or subscription shown at checkout.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V6a4 4 0 0 1 8 0v1"/></svg></div>
+                        <h3>SaaS subscriptions</h3>
+                        <p>Software billed on a recurring plan. Access lasts for the period shown at checkout and renews until you cancel.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h10v10H4z"/><path d="M14 10h6v7h-6z"/><path d="M7 12h4"/></svg></div>
+                        <h3>Web2App access</h3>
+                        <p>Pay on the website. An account is created from that checkout, then you sign in to the web app or member area with the purchase email.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h5"/></svg></div>
+                        <h3>Member area</h3>
+                        <p>A signed-in place for the products on your account. Use the same email address you used at checkout.</p>
+                    </article>
+                    <article class="card" data-reveal>
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+                        <h3>Customer support</h3>
+                        <p>Questions about an order, billing, cancellation, a refund, or the account go to contact@fr7enterprisellc.org.</p>
+                    </article>
+                </div>
             </div>
-            <div class="services-grid">
-                <article class="service-card" id="delivery-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="6" y="12" width="36" height="24" rx="3"/>
-                            <path d="M6 14 l18 12 L42 14"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Delivery</h3>
-                    <p class="service-description">
-                        As soon as payment is completed, access is delivered online. Nothing is shipped.
-                    </p>
-                    <ul class="plain-list">
-                        <li>Access instructions are sent by email to the address used at checkout.</li>
-                        <li>When a product uses an account, you sign in to a member area.</li>
-                        <li>Courses, guides, info-apps, and SaaS are all delivered this way.</li>
+        </section>
+
+        <section class="band" id="about">
+            <div class="wrap about-grid">
+                <div class="about-text" data-reveal>
+                    <p class="sec-k">About</p>
+                    <h2>Who we are</h2>
+                    <p class="about-lead">FR7 ENTERPRISE LLC builds and sells digital products: information products (online courses and digital guides), info-apps, and SaaS subscriptions, all delivered online.</p>
+                    <p>Web2App is how access works. You buy on the web. An account is created from that checkout, and you sign in to the web app or member area with the purchase email.</p>
+                    <p>The company also handles marketing for its own products.</p>
+                    <ul class="checks">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg> Courses and digital guides</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg> Info-apps and SaaS subscriptions</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg> Web checkout, then sign in to your account</li>
                     </ul>
-                </article>
-
-                <article class="service-card" id="billing-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="6" y="12" width="36" height="24" rx="3"/>
-                            <line x1="6" y1="20" x2="42" y2="20"/>
-                            <line x1="12" y1="28" x2="22" y2="28"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Billing</h3>
-                    <p class="service-description">
-                        Information products can be a one-time purchase. Info-apps and SaaS are billed as recurring subscriptions when that is the plan shown at checkout.
-                    </p>
-                    <ul class="plain-list">
-                        <li>The price, billing period, and terms are displayed before you pay.</li>
-                        <li>A subscription renews automatically until you cancel.</li>
-                        <li>You can cancel anytime before the renewal date. The next charge is not made.</li>
-                        <li>Card payments are processed by a third-party payment processor. FR7 does not store full card numbers.</li>
-                    </ul>
-                    <p class="service-description">
-                        Refunds and cancellation are described in the <a class="text-link" href="/refund">Refund Policy</a>. Purchase terms are in the <a class="text-link" href="/terms">Terms of Service</a>.
-                    </p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="about" id="about">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-label">About us</span>
-                <h2 class="section-title">Who we are</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p class="about-lead">
-                        FR7 ENTERPRISE LLC builds and sells digital products: information products (online courses and digital guides), info-apps, and SaaS subscriptions, all delivered online.
-                    </p>
-                    <p>
-                        A purchase is completed at checkout, where the price and the terms are shown before payment. Access then arrives by email or in a member area.
-                    </p>
-                    <p>
-                        The company also handles marketing for its own products.
-                    </p>
-                    <p>
-                        The office is at 8200 NW 41st Street, 2nd Floor, Doral, FL 33166, United States. The registered office is Registered Agents Inc, 30 N Gould St Ste R, Sheridan, WY 82801, United States.
-                    </p>
-                    <div class="about-highlights">
-                        <div class="highlight-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                                <path d="M9 12l2 2 4-4"/>
-                                <circle cx="12" cy="12" r="10"/>
-                            </svg>
-                            <span>Courses and digital guides</span>
-                        </div>
-                        <div class="highlight-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                                <path d="M9 12l2 2 4-4"/>
-                                <circle cx="12" cy="12" r="10"/>
-                            </svg>
-                            <span>Info-apps and SaaS subscriptions</span>
-                        </div>
-                        <div class="highlight-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                                <path d="M9 12l2 2 4-4"/>
-                                <circle cx="12" cy="12" r="10"/>
-                            </svg>
-                            <span>Price and terms shown before payment</span>
-                        </div>
-                    </div>
                 </div>
-                <div class="about-visual">
-                    <svg class="about-illustration" viewBox="0 0 480 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a member area listing digital products and an email confirming access">
-                        <defs>
-                            <linearGradient id="aboutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" style="stop-color:#c2703d;stop-opacity:0.12"/>
-                                <stop offset="100%" style="stop-color:#12232b;stop-opacity:0.04"/>
-                            </linearGradient>
-                        </defs>
+                <aside class="office-card" data-reveal>
+                    <h3>Office</h3>
+                    <p>The office is at 8200 NW 41st Street, 2nd Floor, Doral, FL 33166, United States.</p>
+                </aside>
+            </div>
+        </section>
 
-                        <rect x="40" y="36" width="400" height="230" rx="12" fill="url(#aboutGrad)" stroke="#c2703d" stroke-width="1.2"/>
-                        <line x1="40" y1="76" x2="440" y2="76" stroke="#c2703d" stroke-width="0.8" opacity="0.4"/>
-                        <circle cx="62" cy="56" r="4" fill="#c2703d" opacity="0.5"/>
-                        <circle cx="76" cy="56" r="4" fill="#c2703d" opacity="0.35"/>
-                        <circle cx="90" cy="56" r="4" fill="#c2703d" opacity="0.25"/>
-
-                        <rect x="64" y="100" width="352" height="40" rx="8" stroke="#c2703d" stroke-width="1" opacity="0.7"/>
-                        <rect x="78" y="112" width="22" height="16" rx="2" stroke="#c2703d" stroke-width="1"/>
-                        <line x1="112" y1="120" x2="220" y2="120" stroke="#c2703d" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
-                        <path d="M380 120 l6 6 12-12" stroke="#c2703d" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-
-                        <rect x="64" y="152" width="352" height="40" rx="8" stroke="#c2703d" stroke-width="1" opacity="0.7"/>
-                        <rect x="78" y="164" width="22" height="16" rx="3" stroke="#c2703d" stroke-width="1"/>
-                        <line x1="112" y1="172" x2="200" y2="172" stroke="#c2703d" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
-                        <path d="M380 172 l6 6 12-12" stroke="#c2703d" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-
-                        <rect x="64" y="204" width="352" height="40" rx="8" stroke="#c2703d" stroke-width="1" opacity="0.7"/>
-                        <circle cx="89" cy="224" r="8" stroke="#c2703d" stroke-width="1"/>
-                        <path d="M89 218 a6 6 0 1 1 -3 10" stroke="#c2703d" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-                        <line x1="112" y1="224" x2="230" y2="224" stroke="#c2703d" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
-                        <path d="M380 224 l6 6 12-12" stroke="#c2703d" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-
-                        <rect x="70" y="292" width="250" height="72" rx="12" fill="url(#aboutGrad)" stroke="#c2703d" stroke-width="1.1"/>
-                        <rect x="88" y="314" width="40" height="28" rx="3" stroke="#c2703d" stroke-width="1.2"/>
-                        <path d="M88 314 L108 330 L128 314" stroke="#c2703d" stroke-width="1.2" fill="none"/>
-                        <line x1="144" y1="320" x2="250" y2="320" stroke="#c2703d" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
-                        <line x1="144" y1="336" x2="210" y2="336" stroke="#c2703d" stroke-width="2" opacity="0.25" stroke-linecap="round"/>
-
-                        <circle cx="390" cy="328" r="28" fill="url(#aboutGrad)" stroke="#c2703d" stroke-width="1.2"/>
-                        <path d="M378 328 L386 336 L404 318" stroke="#c2703d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
+        <section id="values">
+            <div class="wrap">
+                <p class="sec-k">Values</p>
+                <h2 data-reveal>How we treat a purchase</h2>
+                <p class="sec-intro" data-reveal>The same rules on the site, at checkout, and in the policies.</p>
+                <div class="values">
+                    <article class="value" data-reveal>
+                        <p class="mono-label">01</p>
+                        <h3>Price first</h3>
+                        <p>The price, billing period, and terms are on the checkout page before any payment is taken.</p>
+                    </article>
+                    <article class="value" data-reveal>
+                        <p class="mono-label">02</p>
+                        <h3>Access after payment</h3>
+                        <p>An account is created when payment is completed. You sign in with the purchase email.</p>
+                    </article>
+                    <article class="value" data-reveal>
+                        <p class="mono-label">03</p>
+                        <h3>Cancel before renewal</h3>
+                        <p>A subscription renews until you cancel. Cancel before the renewal date and the next charge is not made.</p>
+                    </article>
+                    <article class="value" data-reveal>
+                        <p class="mono-label">04</p>
+                        <h3>A real inbox</h3>
+                        <p>Orders, billing, cancellation, refunds, and account deletion are handled at contact@fr7enterprisellc.org.</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="contact" id="contact">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-label">Get in touch</span>
-                <h2 class="section-title">Contact us</h2>
-                <div class="section-divider"></div>
-                <p class="section-subtitle">
-                    Email us about a product, an order, billing, cancellation, or a refund.
-                </p>
+        <section class="band" id="web2app">
+            <div class="wrap">
+                <p class="sec-k">Web2App</p>
+                <h2 data-reveal>From checkout to your account</h2>
+                <p class="sec-intro" data-reveal>Subscriptions and digital products are sold through web checkout. Access is delivered inside FR7's own apps: the web app or a member area.</p>
+                <ol class="steps">
+                    <li class="card" data-reveal>
+                        <p class="mono-label">01</p>
+                        <h3>Choose a plan on the web</h3>
+                        <p>Select a digital product or subscription. The price, billing period, and terms are shown before you pay.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="mono-label">02</p>
+                        <h3>Secure checkout</h3>
+                        <p>Payment happens on the web. Card details go to the payment processor. FR7 does not store full card numbers.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="mono-label">03</p>
+                        <h3>Account created</h3>
+                        <p>As soon as payment is completed, an account is created and access instructions are sent to the purchase email.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="mono-label">04</p>
+                        <h3>Open your account and sign in</h3>
+                        <p>Open the web app or the member area, and sign in with the email used at checkout.</p>
+                    </li>
+                </ol>
             </div>
-            <div class="contact-grid">
-                <div class="contact-card" id="contact-legal-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M4 20 V6 l8-3 8 3 v14"/>
-                            <path d="M9 20 v-6 h6 v6"/>
-                        </svg>
-                    </div>
-                    <div class="contact-detail">
-                        <h4>Legal name</h4>
-                        <p>FR7 ENTERPRISE LLC</p>
-                    </div>
-                </div>
-                <div class="contact-card" id="contact-email-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="2" y="4" width="20" height="16" rx="2"/>
-                            <path d="M22 4 L12 13 L2 4"/>
-                        </svg>
-                    </div>
-                    <div class="contact-detail">
-                        <h4>Email</h4>
-                        <a href="mailto:contact@fr7enterprisellc.org" id="contact-email-link">contact@fr7enterprisellc.org</a>
-                    </div>
-                </div>
-                <div class="contact-card" id="contact-address-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
-                            <circle cx="12" cy="9" r="2.5"/>
-                        </svg>
-                    </div>
-                    <div class="contact-detail">
-                        <h4>Location</h4>
-                        <p>8200 NW 41st Street, 2nd Floor<br>Doral, FL 33166, United States</p>
-                    </div>
-                </div>
-                <div class="contact-card" id="contact-registered-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="4" y="3" width="16" height="18" rx="2"/>
-                            <path d="M8 8h8M8 12h8M8 16h5"/>
-                        </svg>
-                    </div>
-                    <div class="contact-detail">
-                        <h4>Registered Office</h4>
-                        <p>Registered Agents Inc<br>30 N Gould St Ste R<br>Sheridan, WY 82801, United States</p>
-                    </div>
+        </section>
+
+        <section id="faq">
+            <div class="wrap">
+                <p class="sec-k">FAQ</p>
+                <h2 data-reveal>Access, billing, and support</h2>
+                <p class="sec-intro" data-reveal>Short answers. The full rules are in the Terms, Privacy Policy, and Refund Policy.</p>
+                <div class="faq">
+                    <details data-reveal>
+                        <summary>How do I get access after I pay?</summary>
+                        <p>Web checkout creates an account and sends access instructions to the purchase email. Sign in to the web app or member area with that email.</p>
+                    </details>
+                    <details data-reveal>
+                        <summary>What will I be charged?</summary>
+                        <p>The price, billing period, and terms are shown before you pay. Some products are a one-time purchase. Subscriptions renew at the interval shown until you cancel. Card details are handled by the payment processor. FR7 does not store full card numbers.</p>
+                    </details>
+                    <details data-reveal>
+                        <summary>When does a subscription renew?</summary>
+                        <p>It renews automatically at the price and interval shown at checkout until you cancel. Access continues through the period you have already paid for.</p>
+                    </details>
+                    <details data-reveal>
+                        <summary>How do I cancel?</summary>
+                        <p>Cancel at any time by emailing contact@fr7enterprisellc.org or in the member area account settings. Access continues until the end of the paid period, and the next charge is not made. Closing the browser, or deleting the web app, does not cancel the subscription. See the <a class="text-link" href="/subscription-terms">Subscription terms</a>.</p>
+                    </details>
+                    <details data-reveal>
+                        <summary>How do refunds work?</summary>
+                        <p>The first purchase on our website has a 14-day money-back guarantee. Email us within 14 days of the initial charge. Renewal charges are not refundable, except where the law requires it, including statutory rights in the EU and the UK. Duplicate or erroneous charges are refunded. An approved refund returns to the original payment method within 5 to 10 business days. Read the <a class="text-link" href="/refund">Refund Policy</a>.</p>
+                    </details>
+                    <details data-reveal>
+                        <summary>How do I reach support or delete my account?</summary>
+                        <p>Email contact@fr7enterprisellc.org. To delete the account, write from the purchase email. Deletion ends sign-in to the web app and member area. It does not, by itself, cancel a renewal or refund a charge.</p>
+                    </details>
                 </div>
             </div>
-            <div class="contact-actions">
-                <a class="btn btn-primary" href="mailto:contact@fr7enterprisellc.org">Email contact@fr7enterprisellc.org</a>
-                <a class="btn btn-secondary" href="/contact">Contact page</a>
+        </section>
+
+        <section id="contact">
+            <div class="wrap">
+                <div class="cta-banner" data-reveal>
+                    <div>
+                        <p class="sec-k">Contact</p>
+                        <h2>Questions about an order or your account?</h2>
+                        <p>FR7 ENTERPRISE LLC · 8200 NW 41st Street, 2nd Floor, Doral, FL 33166, United States</p>
+                    </div>
+                    <a class="btn btn-primary" href="mailto:contact@fr7enterprisellc.org">Email contact@fr7enterprisellc.org</a>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer class="site-footer" id="site-footer">
-        <div class="footer-container">
-            <div class="footer-main">
-                <div class="footer-brand">
-                    <a href="#hero" class="footer-logo" id="footer-logo">
-                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <rect x="4" y="4" width="32" height="32" rx="8" stroke="currentColor" stroke-width="1.5"/>
-                            <text x="20" y="25.5" text-anchor="middle" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="currentColor">F7</text>
-                        </svg>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="#hero" class="brand foot-brand">
+                        <span class="mark" aria-hidden="true">F7</span>
                         <span>FR7 ENTERPRISE LLC</span>
                     </a>
-                    <p class="footer-description">
-                        FR7 ENTERPRISE LLC builds and sells digital products online: information products
-                        such as courses and digital guides, info-apps, and SaaS subscriptions.
-                    </p>
+                    <p>FR7 ENTERPRISE LLC sells digital products and subscriptions through web checkout. Access opens in the web app or member area.</p>
                 </div>
-                <div class="footer-links-group">
-                    <div class="footer-col">
-                        <h4>Company</h4>
-                        <ul>
-                            <li><a href="/#products" id="footer-products-link">Products</a></li>
-                            <li><a href="/#how-it-works" id="footer-how-link">How it works</a></li>
-                            <li><a href="/#about" id="footer-about-link">About</a></li>
-                            <li><a href="/contact" id="footer-contact-link">Contact</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-col">
-                        <h4>Contact</h4>
-                        <ul>
-                            <li>FR7 ENTERPRISE LLC</li>
-                            <li><a href="mailto:contact@fr7enterprisellc.org">contact@fr7enterprisellc.org</a></li>
-                            <li>8200 NW 41st Street, 2nd Floor<br>Doral, FL 33166, United States</li>
-                            <li>Registered office: Registered Agents Inc<br>30 N Gould St Ste R<br>Sheridan, WY 82801, United States</li>
-                        </ul>
-                    </div>
-                    <div class="footer-col">
-                        <h4>Policies</h4>
-                        <ul>
-                            <li><a href="/terms" id="footer-terms-link">Terms of Service</a></li>
-                            <li><a href="/privacy" id="footer-privacy-link">Privacy Policy</a></li>
-                            <li><a href="/refund" id="footer-refund-link">Refund Policy</a></li>
-                            <li><a href="/contact">Contact</a></li>
-                        </ul>
-                    </div>
+                <div>
+                    <h2>Navigate</h2>
+                    <ul>
+                        <li><a href="/#products">Products</a></li>
+                        <li><a href="/#web2app">Web2App</a></li>
+                        <li><a href="/#about">About</a></li>
+                        <li><a href="/#faq">FAQ</a></li>
+                        <li><a href="/help">Help</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Company</h2>
+                    <ul>
+                        <li>FR7 ENTERPRISE LLC</li>
+                        <li>EIN: 98-1982221</li>
+                        <li><a href="mailto:contact@fr7enterprisellc.org">contact@fr7enterprisellc.org</a></li>
+                        <li>8200 NW 41st Street, 2nd Floor<br>Doral, FL 33166, United States</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Policies</h2>
+                    <ul>
+                        <li><a href="/terms">Terms of Service</a></li>
+                        <li><a href="/privacy">Privacy Policy</a></li>
+                        <li><a href="/subscription-terms">Subscription terms</a></li>
+                        <li><a href="/refund">Refund Policy</a></li>
+                        <li><a href="/help">Help</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 FR7 ENTERPRISE LLC. All rights reserved.</p>
-            </div>
+            <div class="foot-bottom"><p>&copy; 2026 FR7 ENTERPRISE LLC. All rights reserved.</p></div>
         </div>
     </footer>
-
     <script src="/script.js"></script>
 </body>
 </html>

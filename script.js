@@ -1,120 +1,74 @@
-/* ==========================================================================
-   FR7 ENTERPRISE LLC | JavaScript
-   Smooth scroll, header effects, and intersection observer
-   ========================================================================== */
-
 (function () {
     'use strict';
 
-    // ---- Header scroll effect ----
-    const header = document.getElementById('site-header');
+    var header = document.getElementById('site-header');
+    var toggle = document.getElementById('nav-toggle');
+    var links = document.getElementById('nav-links');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    function handleScroll() {
+    function onScroll() {
         if (!header) return;
-        if (window.scrollY > 40) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
+        header.classList.toggle('scrolled', window.scrollY > 8);
     }
 
     if (header) {
-        window.addEventListener('scroll', handleScroll, { passive: true });
-        handleScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
     }
 
-    // ---- Mobile navigation toggle ----
-    const navToggle = document.getElementById('nav-toggle');
-    const navLinks = document.getElementById('nav-links');
-
-    if (navToggle && navLinks) {
-        navToggle.addEventListener('click', function () {
-            var open = navLinks.classList.toggle('open');
-            navToggle.classList.toggle('active');
-            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (toggle && links) {
+        toggle.addEventListener('click', function () {
+            var open = links.classList.toggle('open');
+            toggle.classList.toggle('active', open);
+            if (header) header.classList.toggle('menu-open', open);
+            toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
-
-        // Close nav when link is clicked
-        navLinks.querySelectorAll('.nav-link').forEach(function (link) {
+        links.querySelectorAll('a').forEach(function (link) {
             link.addEventListener('click', function () {
-                navLinks.classList.remove('open');
-                navToggle.classList.remove('active');
-                navToggle.setAttribute('aria-expanded', 'false');
+                links.classList.remove('open');
+                toggle.classList.remove('active');
+                if (header) header.classList.remove('menu-open');
+                toggle.setAttribute('aria-expanded', 'false');
             });
         });
     }
 
-    // ---- Smooth scroll for anchor links ----
     document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
         anchor.addEventListener('click', function (e) {
-            var targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-            
-            var target = document.querySelector(targetId);
-            if (target) {
-                e.preventDefault();
-                var headerOffset = 80;
-                var elementPosition = target.getBoundingClientRect().top;
-                var offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-
-                window.scrollTo({
-                    top: offsetPosition,
-                    behavior: 'smooth'
-                });
-            }
+            var id = this.getAttribute('href');
+            if (!id || id === '#') return;
+            var target = document.querySelector(id);
+            if (!target) return;
+            e.preventDefault();
+            var top = target.getBoundingClientRect().top + window.pageYOffset - 84;
+            window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
         });
     });
 
-    // ---- Fade-in animations on scroll ----
-    var fadeElements = document.querySelectorAll(
-        '.section-header, .about-text, .about-visual, .service-card, .contact-card'
-    );
-
-    fadeElements.forEach(function (el) {
-        el.classList.add('fade-in');
-    });
-
-    var observer = new IntersectionObserver(
-        function (entries) {
+    var nodes = document.querySelectorAll('[data-reveal]');
+    if (!reduce && nodes.length && 'IntersectionObserver' in window) {
+        nodes.forEach(function (node) { node.classList.add('reveal'); });
+        var io = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
                 if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
+                    entry.target.classList.add('in');
+                    io.unobserve(entry.target);
                 }
             });
-        },
-        {
-            threshold: 0.12,
-            rootMargin: '0px 0px -40px 0px'
-        }
-    );
-
-    fadeElements.forEach(function (el) {
-        observer.observe(el);
-    });
-
-    // ---- Active nav link highlighting ----
-    var sections = document.querySelectorAll('section[id]');
-
-    function highlightNav() {
-        var scrollY = window.pageYOffset;
-
-        sections.forEach(function (section) {
-            var sectionTop = section.offsetTop - 120;
-            var sectionBottom = sectionTop + section.offsetHeight;
-            var sectionId = section.getAttribute('id');
-
-            var link = document.querySelector('.nav-link[href="#' + sectionId + '"]');
-            if (link) {
-                if (scrollY >= sectionTop && scrollY < sectionBottom) {
-                    link.classList.add('active');
-                } else {
-                    link.classList.remove('active');
-                }
-            }
-        });
+        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+        nodes.forEach(function (node) { io.observe(node); });
     }
 
-    window.addEventListener('scroll', highlightNav, { passive: true });
-
+    var sections = document.querySelectorAll('section[id]');
+    function highlight() {
+        var y = window.pageYOffset;
+        sections.forEach(function (section) {
+            var top = section.offsetTop - 120;
+            var id = section.getAttribute('id');
+            var link = document.querySelector('.nav-links a[href="#' + id + '"]');
+            if (!link) return;
+            link.classList.toggle('active', y >= top && y < top + section.offsetHeight);
+        });
+    }
+    window.addEventListener('scroll', highlight, { passive: true });
 })();
